@@ -27,6 +27,14 @@ Altri dispositivi sono in cantiere.
   ritmo, circolo e respiro. Nel guscio i tasti fisici del tablet diventano accensione, carica e scarica, con suono e
   vibrazione.
 
+**Novità: il guscio moderno del monitor per iPad.** Tasche rigide per ECG, SpO2 e bracciale, tasca posteriore per la
+busta delle piastre, caricabatterie da fuori. STL e istruzioni nella
+[repository del monitor](https://github.com/Franz8787/similfranz-monitor/blob/main/stampa3d/guscio-moderno/README.md).
+
+<p align="center"><img src="img/guscio-moderno.jpg" width="80%" alt="Render del guscio moderno del monitor per iPad: scocca grigia, cornice, maniglia e tasche nere, schermo acceso con le tracce del monitor"></p>
+
+<!-- FOTO: il guscio moderno stampato, tre quarti frontale. File: img/guscio-moderno-foto.jpg -->
+
 Monitor e regia si collegano direttamente fra loro; il saturimetro si appoggia all'hotspot del tuo telefono.
 Niente router, niente internet, niente abbonamenti.
 

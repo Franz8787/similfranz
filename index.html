@@ -246,6 +246,14 @@ h3{font:700 1.4rem/1.15 var(--display);margin:0 0 8px;letter-spacing:-.01em}
 .tk-bar i{display:block;height:100%;border-radius:6px;background:var(--hub)}
 .tk-val{font:600 .9rem/1 var(--mono);text-align:right;color:#eef3f6;white-space:nowrap}
 .tk-note{margin-top:18px;color:#9fb0ba;font-size:.88rem;max-width:74ch}
+/* guscio moderno del monitor per iPad */
+.gus{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;margin:0}
+.gus figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#05080c}
+.gus img{display:block;width:100%;height:100%;object-fit:cover}
+.gus .side{display:grid;gap:18px}
+.gus-note{margin-top:18px;color:#9fb0ba;font-size:.88rem;max-width:74ch}
+.gus-note a{color:var(--cyan)}
+@media (max-width:760px){.gus{grid-template-columns:1fr}.gus .side{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.tk-top{grid-template-columns:1fr}.tk-row{grid-template-columns:1fr 4.6rem}.tk-name{grid-column:1/-1}}
 
 /* chi */
@@ -668,6 +676,23 @@ requestAnimationFrame(function(n){last=n;step(n)});
       <p class="intro">Dai al tuo scenario la fedeltà funzionale che serve, con quello che hai già in un cassetto. Un pomeriggio di lavoro, una stampante 3D, e un dispositivo dimenticato torna a fare la sua parte.</p>
 
       <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section id="guscio-moderno" class="backdrop">
+    <div class="wrap">
+      <p class="kicker">Novità · Monitor per iPad</p>
+      <h2>Un guscio nuovo, con le tasche per le sonde.</h2>
+      <p class="intro">Il monitor per iPad mini® ha un secondo guscio da stampare in 3D: scocca a cuneo, maniglia ad arco, tasche rigide per ECG, SpO2 e bracciale, una tasca posteriore per la busta delle piastre. Il caricabatterie si attacca da fuori.</p>
+      <div class="gus reveal">
+        <figure><img src="img/guscio-moderno.jpg" alt="Render del guscio moderno del monitor per iPad su fondo scuro: scocca grigia, cornice, maniglia e tasche nere, schermo acceso con le tracce del monitor, etichette ECG, SpO2 e NIBP" loading="lazy"></figure>
+        <div class="side">
+          <figure><img src="img/guscio-moderno-tasche.jpg" alt="Render delle tasche del guscio moderno: il cavo ECG e il sensore SpO2 escono dalla tasca destra" loading="lazy"></figure>
+          <figure><img src="img/guscio-moderno-dettaglio.jpg" alt="Render ravvicinato del guscio moderno: contorno rosso sul tasto Home e targhetta similFranz MONITOR" loading="lazy"></figure>
+        </div>
+      </div>
+      <!-- FOTO: il guscio moderno stampato, su fondo scuro, tre quarti frontale. File: img/guscio-moderno-foto.jpg (JPEG ~1200 px, sotto i 200 KB, senza EXIF né GPS) -->
+      <p class="gus-note">Render del modello 3D: le foto del guscio stampato arriveranno a breve. STL, materiali, inserti a caldo e montaggio nella <a href="https://github.com/Franz8787/similfranz-monitor/blob/main/stampa3d/guscio-moderno/README.md">repository del monitor per iPad</a>. Modelli 3D CC BY-NC 4.0.</p>
     </div>
   </section>
 
