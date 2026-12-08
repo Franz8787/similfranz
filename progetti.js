@@ -59,7 +59,7 @@ window.SIMILFRANZ_PROGETTI = [
     id: "monitor-ipad",
     nome: "similFranz Monitor per iPad",
     dispositivo: "iPad mini® di 1ª generazione · regia su un secondo iPad mini o sul Pocket, su iPod touch® di 5ª generazione",
-    descrizione: "Un monitor-defibrillatore con tre layout originali: ICU, extraH e DAE. Carica, scarica, sincronizzazione e pacing. Dalla regia dai i cue al momento giusto, conduci lo scenario a fasi, e il registro prepara il debriefing.",
+    descrizione: "Un monitor-defibrillatore con tre layout originali: ICU, extraH e DAE. Carica, scarica, sincronizzazione e pacing; nel guscio moderno il tasto Home dell'iPad diventa il tasto SCARICA. Dalla regia dai i cue al momento giusto, conduci lo scenario a fasi, e il registro prepara il debriefing.",
     stato: "disponibile",
     pagina: "https://franz8787.github.io/similfranz-monitor/",
     doi: "10.5281/zenodo.24232019",
