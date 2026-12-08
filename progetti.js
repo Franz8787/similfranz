@@ -63,8 +63,8 @@ window.SIMILFRANZ_PROGETTI = [
     stato: "disponibile",
     pagina: "https://franz8787.github.io/similfranz-monitor/",
     doi: "10.5281/zenodo.24232019",
-    immagine: "img/monitor-ipad.jpg",
-    alt: "Il monitor similFranz nel suo guscio stampato in 3D e, accanto, il secondo iPad con la regia del facilitatore",
+    immagine: "img/monitor-ipad.jpg?v=2",
+    alt: "Il monitor similFranz per iPad nel guscio moderno: schermo acceso, maniglia, tasche per ECG, SpO2 e bracciale",
     accento: "#46f2a0",
     regia_web: "regia web dal computer: parametri, scenari a fasi, registro e debriefing",
     sala: {
