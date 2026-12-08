@@ -31,7 +31,7 @@ Altri dispositivi sono in cantiere.
 tasche per ECG, SpO2 e bracciale e la busta delle piastre dietro; il tasto Home dell'iPad diventa il tasto SCARICA.
 Nella stessa versione: ECG a 12 derivazioni trasmesso alla Centrale Operativa, metronomo RCP per l'istruttore,
 controller con il tema chiaro. STL e istruzioni nella
-[repository del monitor](https://github.com/Franz8787/similfranz-monitor/blob/main/stampa3d/guscio-moderno/README.md).
+[repository del monitor](https://github.com/Franz8787/similfranz-monitor/blob/main/stampa3d/README.md).
 
 <p align="center"><img src="img/guscio-moderno-foto.jpg" width="80%" alt="Foto del guscio moderno stampato del monitor per iPad: cornice nera, etichetta rossa di scarica sul tasto Home, maniglia, scocca grigio chiaro, tasche con le etichette NIBP, ECG e SpO2"></p>
 
